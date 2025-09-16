@@ -1,0 +1,536 @@
+body{
+    scroll-behavior: smooth !important;
+}
+
+html, body {
+    overflow-x: hidden !important; /* prevent horizontal overflow */
+    overflow-y: auto !important;   /* always allow vertical scrolling */
+}
+/* ---------- Global Dark Mode ---------- */
+/*---------------------------------------------
+ Dark Mode Styles
+---------------------------------------------*/
+
+/* Apply dark theme to the whole page */
+html[data-theme="dark"],
+body[data-theme="dark"] {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+    transition: background-color 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+            color 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+            border-color 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+            box-shadow 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Navbar */
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] .offcanvas,
+html[data-theme="dark"] .offcanvas-body,
+html[data-theme="dark"] .offcanvas-header {
+    background-color: #1f1f1f !important;
+    color: #e0e0e0 !important;
+}
+
+/* Navbar links */
+html[data-theme="dark"] .nav-link,
+html[data-theme="dark"] .navbar-brand span,
+html[data-theme="dark"] .navbar-brand img {
+    color: #e0e0e0 !important;
+}
+
+/* Navbar toggler */
+html[data-theme="dark"] .navbar-toggler {
+    border-color: #ffc107 !important;
+}
+
+/* Cards */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .card-body,
+html[data-theme="dark"] .property-card,
+html[data-theme="dark"] .card-img,
+html[data-theme="dark"] .card-img1,
+html[data-theme="dark"] .card-img2 {
+    background-color: #1f1f1f !important;
+    color: #e0e0e0 !important;
+    border-color: #333 !important;
+}
+
+/* Buttons */
+html[data-theme="dark"] .btn {
+    background-color: #333 !important;
+    color: #fff !important;
+    border: 1px solid #555 !important;
+}
+
+html[data-theme="dark"] .btn:hover {
+    background-color: #444 !important;
+    color: #fff !important;
+}
+
+/* Inputs and form elements */
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #555 !important;
+}
+
+/* Links */
+html[data-theme="dark"] a,
+html[data-theme="dark"] .text-warning {
+    color: #ffc107 !important;
+}
+html[data-theme="dark"] a:hover {
+    color: #ffca2c !important;
+}
+
+/* Sections */
+html[data-theme="dark"] header,
+html[data-theme="dark"] main,
+html[data-theme="dark"] section,
+html[data-theme="dark"] footer,
+html[data-theme="dark"] .down-header {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Dark mode for Bootstrap modal */
+[data-theme="dark"] .modal-content {
+    background-color: #1e1e1e !important;   /* dark background */
+    color: #e0e0e0 !important;              /* light text */
+    border: 1px solid #444 !important;      /* dark border */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.7) !important; /* darker shadow */
+}
+
+/* Header, body, footer */
+[data-theme="dark"] .modal-header,
+[data-theme="dark"] .modal-body,
+[data-theme="dark"] .modal-footer {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-color: #444 !important;          /* enforce dark border */
+}
+
+/* Ensure the top and bottom borders of header/footer */
+[data-theme="dark"] .modal-header {
+    border-bottom: 1px solid #444 !important;
+}
+
+[data-theme="dark"] .modal-footer {
+    border-top: 1px solid #444 !important;
+}
+
+/* List group items inside modal */
+[data-theme="dark"] .modal .list-group-item {
+    background-color: #2a2a2a !important;
+    color: #f1f1f1 !important;
+    border-color: #444 !important;
+}
+
+[data-theme="dark"] .modal .list-group-item:hover {
+    background-color: #3a3a3a !important;
+    color: #fff !important;
+}
+
+/* Buttons inside modal */
+[data-theme="dark"] .modal .btn-outline-danger {
+    color: #ff6b6b !important;
+    border-color: #ff6b6b !important;
+}
+
+[data-theme="dark"] .modal .btn-outline-danger:hover {
+    background-color: #ff6b6b !important;
+    color: #fff !important;
+}
+
+
+/* Carousel */
+html[data-theme="dark"] .carousel,
+html[data-theme="dark"] .carousel-inner,
+html[data-theme="dark"] .carousel-item {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Text adjustments */
+html[data-theme="dark"] .text-black {
+    color: #e0e0e0 !important;
+}
+html[data-theme="dark"] .text-muted {
+    color: #a0a0a0 !important;
+}
+
+/* Badges */
+html[data-theme="dark"] .badge {
+    background-color: #ffc107 !important;
+    color: #121212 !important;
+}
+
+/* Images & backgrounds inside cards */
+html[data-theme="dark"] .bg-dark {
+    background-color: #1e1e1e !important;
+}
+
+/* Scroll top button */
+html[data-theme="dark"] .scroll-top {
+    background-color: #ffc107 !important;
+}
+html[data-theme="dark"] .scroll-top i {
+    color: #121212 !important;
+}
+
+/* Smooth transition for everything */
+html[data-theme="dark"] *,
+html[data-theme="dark"] *::before,
+html[data-theme="dark"] *::after {
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+/*--------------------------------------------------------------
+# Typography & Navbar
+--------------------------------------------------------------*/
+.f-1 {
+  font-size: 0.8rem; /* Navbar font size */
+}
+
+.navbar-toggler {
+  border: 1px solid #ffc107;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+/*--------------------------------------------------------------
+# Layout & Containers
+--------------------------------------------------------------*/
+section,
+.container,
+.container-fluid,
+.card {
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+/*--------------------------------------------------------------
+# Card Images
+--------------------------------------------------------------*/
+.card-img {
+  background-image: conic-gradient(grey, rgb(32, 32, 32)) !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  height: 180px !important;
+  width: 350px !important;
+  background-size: cover !important;
+}
+
+.card-img1 {
+  background-image: conic-gradient(black, grey) !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  height: 180px !important;
+  min-width: 150px !important;
+  background-size: cover !important;
+}
+
+.card-img2 {
+  background-image: conic-gradient(rgb(32, 32, 32), grey) !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover !important;
+  height: 180px !important;
+  width: 350px !important;
+  background-size: cover !important;
+}
+
+/*--------------------------------------------------------------
+# Cards & Property Cards
+--------------------------------------------------------------*/
+.property-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+}
+
+.property-card img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/*--------------------------------------------------------------
+# Background & Colors
+--------------------------------------------------------------*/
+.bg-dark-grey {
+  background-color: #f5f3f3 !important;
+}
+
+/*--------------------------------------------------------------
+# Carousel Indicators
+--------------------------------------------------------------*/
+.carousel-indicators [data-bs-target] {
+  background-color: #333;
+}
+
+/*--------------------------------------------------------------
+# Scroll Top Button
+--------------------------------------------------------------*/
+.scroll-top {
+  position: fixed;
+  visibility: hidden;
+  opacity: 0;
+  right: 15px;
+  bottom: -15px;
+  z-index: 99999;
+  background-color: #ffc107 !important;
+  width: 44px;
+  height: 44px;
+  border-radius: 50px;
+  transition: all 0.4s;
+}
+
+.scroll-top i {
+  font-size: 24px;
+  color: black !important;
+  line-height: 0;
+}
+
+.scroll-top:hover {
+  background-color: color-mix(in srgb, red, transparent 20%);
+  color: black;
+}
+
+.scroll-top.active {
+  visibility: visible;
+  opacity: 1;
+  bottom: 15px;
+}
+
+/*--------------------------------------------------------------
+# Preloader
+--------------------------------------------------------------*/
+#preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  overflow: hidden;
+  background-color: white;
+  transition: all 0.6s ease-out;
+  width: 100%;
+  height: 100vh;
+}
+
+#preloader:before,
+#preloader:after {
+  content: "";
+  position: absolute;
+  border: 4px solid yellow;
+  border-radius: 50%;
+  animation: animate-preloader 2s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+}
+
+#preloader:after {
+  animation-delay: -0.5s;
+}
+
+@keyframes animate-preloader {
+  0% {
+    width: 10px;
+    height: 10px;
+    top: calc(50% - 5px);
+    left: calc(50% - 5px);
+    opacity: 1;
+  }
+  100% {
+    width: 72px;
+    height: 72px;
+    top: calc(50% - 36px);
+    left: calc(50% - 36px);
+    opacity: 0;
+  }
+}
+
+/*--------------------------------------------------------------
+# Google Translate Styling
+--------------------------------------------------------------*/
+.translate-badge {
+  display: inline-block !important;
+  padding: 3px 10px !important;
+  border-radius: 20px !important;
+  background-color: #ffc107 !important;
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  color: #000 !important;
+  line-height: 1 !important;
+  vertical-align: middle !important;
+}
+
+.goog-te-gadget select {
+  background: transparent !important;
+  border: none !important;
+  font-size: 0.8rem !important;
+  font-weight: 601 !important;
+  color: #000 !important;
+  cursor: pointer !important;
+  outline: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: auto !important;
+  width: auto !important;
+}
+
+.goog-logo-link,
+.goog-te-gadget span {
+  display: none !important;
+}
+
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+/* Hide the top banner */
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+/*--------------------------------------------------------------
+# Navbar & Offcanvas
+--------------------------------------------------------------*/
+.navbar,
+.offcanvas-body {
+  overflow: visible !important;
+  z-index: 1051; /* higher than navbar */
+}
+
+/*--------------------------------------------------------------
+# Mobile Modal Fixes
+--------------------------------------------------------------*/
+.modal {
+  z-index: 9999 !important;
+  background: transparent !important;
+  pointer-events: auto !important;
+}
+
+.modal-backdrop {
+  z-index: 9998 !important;
+  display: none !important;
+}
+
+.modal-content {
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5) !important;
+  border: 2px solid #dee2e6 !important;
+}
+
+.btn-close {
+  padding: 0.5rem !important;
+  margin: -0.5rem -0.5rem -0.5rem auto !important;
+  font-size: 1.5rem !important;
+  min-width: 48px !important;
+  min-height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.list-group-item {
+  padding: 1.2rem !important;
+  font-size: 1.1rem !important;
+  min-height: 60px !important;
+  cursor: pointer !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/*--------------------------------------------------------------
+# Responsive Adjustments
+--------------------------------------------------------------*/
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    text-align: center;
+    margin-top: 1rem;
+  }
+  .navbar-nav .nav-item {
+    margin: 0.25rem 0;
+  }
+  .down-header .nav {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .modal-dialog {
+    margin: 2rem 1rem !important;
+    max-width: calc(100% - 2rem) !important;
+  }
+  .modal-header,
+  .modal-body,
+  .modal-footer {
+    padding: 1.5rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .f-1 {
+    font-size: 0.8rem;
+  }
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .down-header .nav {
+    gap: 1rem !important;
+  }
+  .navbar-brand img {
+    width: 25px;
+  }
+  .modal-dialog {
+    margin: 1rem !important;
+    max-width: calc(100% - 2rem) !important;
+  }
+  .modal-content {
+    min-height: auto !important;
+  }
+  .modal-header,
+  .modal-body,
+  .modal-footer {
+    padding: 1rem !important;
+  }
+}
+
+/* Carousel slide transition with bouncy easing */
+.carousel .carousel-item {
+    transition: transform 1s cubic-bezier(0.68, -0.55, 0.265, 1.55) !important;
+}
+
+/* Scale and slight bounce effect for images */
+.carousel-item img {
+    transition: transform 1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    transform: scale(0.95);
+}
+
+/* Make the active slide image pop slightly */
+.carousel-item.active img {
+    transform: scale(1);
+}
+
+@media (max-width: 991px){
+  .f-1{
+    color: black!important;
+  }
+  .f-2{
+    color: black!important;
+  }
+}
+
